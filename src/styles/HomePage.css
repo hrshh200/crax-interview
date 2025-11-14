@@ -1,0 +1,67 @@
+.home-page {
+  min-height: 100vh;
+  background-color: #f9fafb;
+}
+
+.home-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 640px) {
+  .home-container {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .home-container {
+    padding: 3rem 2rem;
+  }
+}
+
+.home-header {
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+  .home-header {
+    margin-bottom: 3rem;
+  }
+}
+
+.home-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .home-title {
+    font-size: 2.25rem;
+  }
+}
+
+.home-description {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+@media (min-width: 640px) {
+  .home-description {
+    font-size: 1.125rem;
+  }
+}
+
+.qa-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .qa-grid {
+    gap: 2rem;
+  }
+}
